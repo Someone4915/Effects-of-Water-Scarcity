@@ -49,6 +49,8 @@ body {
 
 .eyebrow--blue { color: var(--clr-primary); margin-bottom: 0.5rem; font-size: 3.5rem}
 
+.eyebrow--alt { color:  #f0c060; margin-bottom: 0.5rem; font-size: 3.5rem}
+
 .btn {
   display: inline-block;
   padding: 0.75rem 1.75rem;
@@ -219,6 +221,8 @@ body {
   text-align: center;
   max-width: 600px;
   margin: 0 auto 4rem;
+  color: var(--clr-muted);
+  align-items: center;
 }
 
 .section__title {
@@ -238,6 +242,16 @@ body {
   line-height: 1.2;
   margin-bottom: 3rem;
   text-align: left;
+  padding-top: 10%;
+}
+.section__title-light {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  color: var(--clr-accent);
+  line-height: 1.2;
+  margin-bottom: 3rem;
+  text-align: left;
 }
 .section__title--alt{
   color: #8e4608;
@@ -251,7 +265,6 @@ body {
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 5rem;
   align-items: center;
 }
 
@@ -316,7 +329,15 @@ body {
   max-width: 850px;
   margin: 0 auto;
   text-align: center;
+  color: var(--clr-muted);
 }
+.mission-block__alt {
+  max-width: 1000px;
+  margin: auto auto;
+  text-align: center;
+  color: var(--clr-surface);
+}
+
 
 .mission-quote {
   font-family: var(--font-display);
@@ -516,6 +537,7 @@ table {
 
     border-collapse: collapse;
     padding: 3rem 0;
+    margin: 0 auto;
 }
 
 tr {
@@ -524,7 +546,7 @@ tr {
 
 td {
     text-align: left;
-    padding: 2rem 0;
+    padding: 5rem 0;
     font-size: 1.2rem;
     color: var(--clr-muted);
     max-width: 300px;
@@ -541,4 +563,33 @@ th {
 h3{
   margin-top: 1rem;
   text-align: left;
+}
+
+.causes {
+    text-align: left;
+    padding: 5rem 0;
+    font-size: 1.2rem;
+    color: var(--clr-surface);
+    min-width: 500px;
+    max-width: 650px;
+    padding-right: 10rem;
+}
+.causes-right {
+    text-align: left;
+    font-size: 1.2rem;
+    color: var(--clr-surface);
+    min-width: 600px;
+}
+
+.causes-container {
+    padding: 10%;
+}
+
+iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+.center {
+    text-align: center;
 }
